@@ -1,0 +1,18 @@
+#!/usr/bin/env python3
+
+import pandas as pd
+
+def subsetting_with_loc():
+    df = pd.read_csv("src/municipal.tsv", delimiter="\t", index_col=0)
+    mcp_swedish_foreign = df.loc["Akaa":"Äänekoski", [
+    "Population",
+    "Share of Swedish-speakers of the population, %",
+    "Share of foreign citizens of the population, %"
+    ]]
+    return mcp_swedish_foreign
+
+def main():
+    return
+
+if __name__ == "__main__":
+    main()
